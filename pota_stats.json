@@ -1,15 +1,15 @@
 {
   "metadata": {
     "source": "api.pota.app",
-    "updated_at_utc": "2026-12-01T09:13:41.631756+00:00",
-    "updated_at_human": "2026-12-01 09:13:41 UTC",
+    "updated_at_utc": "2026-12-02T15:55:03.019031+00:00",
+    "updated_at_human": "2026-12-02 15:55:03 UTC",
     "scope": "Portugal (Continente, Açores, Madeira)"
   },
   "summary": {
     "total_parks": 410,
-    "total_activations": 4458,
-    "total_qsos": 249513,
-    "total_attempts": 4884,
+    "total_activations": 4469,
+    "total_qsos": 249932,
+    "total_attempts": 4895,
     "never_activated_count": 82
   },
   "top_activated": [
@@ -18,27 +18,27 @@
       "reference": "PT-0051",
       "name": "Parque Natural da Ria Formosa Nature Park",
       "locationDesc": "PT-FA",
-      "activations": 286,
-      "qsos": 18614,
-      "attempts": 291
+      "activations": 287,
+      "qsos": 18653,
+      "attempts": 292
     },
     {
       "rank": 2,
       "reference": "PT-0054",
       "name": "Ria Formosa Natura 2000",
       "locationDesc": "PT-FA",
-      "activations": 278,
-      "qsos": 17289,
-      "attempts": 282
+      "activations": 279,
+      "qsos": 17328,
+      "attempts": 283
     },
     {
       "rank": 3,
       "reference": "PT-0070",
       "name": "Reserva da Biosfera Transfronteirica Geres-Xures UNESCO Biosphere Reserve",
       "locationDesc": "PT-BR,PT-VC,PT-VR",
-      "activations": 120,
-      "qsos": 4503,
-      "attempts": 123
+      "activations": 121,
+      "qsos": 4535,
+      "attempts": 124
     },
     {
       "rank": 4,
@@ -110,24 +110,24 @@
       "reference": "PT-0051",
       "name": "Parque Natural da Ria Formosa Nature Park",
       "locationDesc": "PT-FA",
-      "qsos": 18614,
-      "activations": 286
+      "qsos": 18653,
+      "activations": 287
     },
     {
       "rank": 2,
       "reference": "PT-0054",
       "name": "Ria Formosa Natura 2000",
       "locationDesc": "PT-FA",
-      "qsos": 17289,
-      "activations": 278
+      "qsos": 17328,
+      "activations": 279
     },
     {
       "rank": 3,
       "reference": "PT-0164",
       "name": "Parque Natural de Sao Miguel Nature Park",
       "locationDesc": "PT-AC",
-      "qsos": 16548,
-      "activations": 30
+      "qsos": 16576,
+      "activations": 31
     },
     {
       "rank": 4,
