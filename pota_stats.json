@@ -1,15 +1,15 @@
 {
   "metadata": {
     "source": "api.pota.app",
-    "updated_at_utc": "2026-12-06T01:26:39.447939+00:00",
-    "updated_at_human": "2026-12-06 01:26:39 UTC",
+    "updated_at_utc": "2026-12-07T01:43:13.781358+00:00",
+    "updated_at_human": "2026-12-07 01:43:13 UTC",
     "scope": "Portugal (Continente, Açores, Madeira)"
   },
   "summary": {
     "total_parks": 410,
-    "total_activations": 4483,
-    "total_qsos": 249948,
-    "total_attempts": 4909,
+    "total_activations": 4492,
+    "total_qsos": 250197,
+    "total_attempts": 4918,
     "never_activated_count": 82
   },
   "top_activated": [
@@ -18,18 +18,18 @@
       "reference": "PT-0051",
       "name": "Parque Natural da Ria Formosa Nature Park",
       "locationDesc": "PT-FA",
-      "activations": 290,
-      "qsos": 18632,
-      "attempts": 295
+      "activations": 291,
+      "qsos": 18658,
+      "attempts": 296
     },
     {
       "rank": 2,
       "reference": "PT-0054",
       "name": "Ria Formosa Natura 2000",
       "locationDesc": "PT-FA",
-      "activations": 282,
-      "qsos": 17302,
-      "attempts": 286
+      "activations": 283,
+      "qsos": 17328,
+      "attempts": 287
     },
     {
       "rank": 3,
@@ -72,18 +72,18 @@
       "reference": "PT-0064",
       "name": "Parque Natural das Serras de Aire e Candeeiros Nature Park",
       "locationDesc": "PT-LE,PT-SA",
-      "activations": 88,
-      "qsos": 3136,
-      "attempts": 96
+      "activations": 89,
+      "qsos": 3147,
+      "attempts": 97
     },
     {
       "rank": 8,
       "reference": "PT-0068",
       "name": "Serras d'Aire e Candeeiros Natura 2000",
       "locationDesc": "PT-LE,PT-SA",
-      "activations": 78,
-      "qsos": 2832,
-      "attempts": 84
+      "activations": 79,
+      "qsos": 2843,
+      "attempts": 85
     },
     {
       "rank": 9,
@@ -110,16 +110,16 @@
       "reference": "PT-0051",
       "name": "Parque Natural da Ria Formosa Nature Park",
       "locationDesc": "PT-FA",
-      "qsos": 18632,
-      "activations": 290
+      "qsos": 18658,
+      "activations": 291
     },
     {
       "rank": 2,
       "reference": "PT-0054",
       "name": "Ria Formosa Natura 2000",
       "locationDesc": "PT-FA",
-      "qsos": 17302,
-      "activations": 282
+      "qsos": 17328,
+      "activations": 283
     },
     {
       "rank": 3,
