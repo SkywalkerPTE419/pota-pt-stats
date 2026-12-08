@@ -1,15 +1,15 @@
 {
   "metadata": {
     "source": "api.pota.app",
-    "updated_at_utc": "2026-12-07T01:43:13.781358+00:00",
-    "updated_at_human": "2026-12-07 01:43:13 UTC",
+    "updated_at_utc": "2026-12-08T06:38:04.074111+00:00",
+    "updated_at_human": "2026-12-08 06:38:04 UTC",
     "scope": "Portugal (Continente, Açores, Madeira)"
   },
   "summary": {
     "total_parks": 410,
-    "total_activations": 4492,
-    "total_qsos": 250197,
-    "total_attempts": 4918,
+    "total_activations": 4516,
+    "total_qsos": 251038,
+    "total_attempts": 4942,
     "never_activated_count": 82
   },
   "top_activated": [
@@ -18,54 +18,54 @@
       "reference": "PT-0051",
       "name": "Parque Natural da Ria Formosa Nature Park",
       "locationDesc": "PT-FA",
-      "activations": 291,
-      "qsos": 18658,
-      "attempts": 296
+      "activations": 294,
+      "qsos": 18810,
+      "attempts": 299
     },
     {
       "rank": 2,
       "reference": "PT-0054",
       "name": "Ria Formosa Natura 2000",
       "locationDesc": "PT-FA",
-      "activations": 283,
-      "qsos": 17328,
-      "attempts": 287
+      "activations": 286,
+      "qsos": 17480,
+      "attempts": 290
     },
     {
       "rank": 3,
       "reference": "PT-0070",
       "name": "Reserva da Biosfera Transfronteirica Geres-Xures UNESCO Biosphere Reserve",
       "locationDesc": "PT-BR,PT-VC,PT-VR",
-      "activations": 121,
-      "qsos": 4535,
-      "attempts": 124
+      "activations": 123,
+      "qsos": 4588,
+      "attempts": 126
     },
     {
       "rank": 4,
       "reference": "PT-0048",
       "name": "Cerro da Cabeca Natura 2000",
       "locationDesc": "PT-FA",
-      "activations": 116,
-      "qsos": 6900,
-      "attempts": 116
+      "activations": 118,
+      "qsos": 6953,
+      "attempts": 118
     },
     {
       "rank": 5,
+      "reference": "PT-0014",
+      "name": "Costa Sudoeste Natura 2000",
+      "locationDesc": "PT-BE,PT-FA,PT-SE",
+      "activations": 93,
+      "qsos": 10876,
+      "attempts": 98
+    },
+    {
+      "rank": 6,
       "reference": "PT-0041",
       "name": "Parque Natural de Sintra-Cascais Nature Park",
       "locationDesc": "PT-LI",
       "activations": 93,
       "qsos": 3805,
       "attempts": 119
-    },
-    {
-      "rank": 6,
-      "reference": "PT-0014",
-      "name": "Costa Sudoeste Natura 2000",
-      "locationDesc": "PT-BE,PT-FA,PT-SE",
-      "activations": 92,
-      "qsos": 10799,
-      "attempts": 97
     },
     {
       "rank": 7,
@@ -87,21 +87,21 @@
     },
     {
       "rank": 9,
+      "reference": "PT-0094",
+      "name": "Parque Florestal de Monsanto National Park",
+      "locationDesc": "PT-LI",
+      "activations": 76,
+      "qsos": 2247,
+      "attempts": 83
+    },
+    {
+      "rank": 10,
       "reference": "PT-0028",
       "name": "Serra da Estrela Nature Park",
       "locationDesc": "PT-CB,PT-GU",
       "activations": 75,
       "qsos": 2467,
       "attempts": 86
-    },
-    {
-      "rank": 10,
-      "reference": "PT-0094",
-      "name": "Parque Florestal de Monsanto National Park",
-      "locationDesc": "PT-LI",
-      "activations": 74,
-      "qsos": 2225,
-      "attempts": 81
     }
   ],
   "top_qsos": [
@@ -110,16 +110,16 @@
       "reference": "PT-0051",
       "name": "Parque Natural da Ria Formosa Nature Park",
       "locationDesc": "PT-FA",
-      "qsos": 18658,
-      "activations": 291
+      "qsos": 18810,
+      "activations": 294
     },
     {
       "rank": 2,
       "reference": "PT-0054",
       "name": "Ria Formosa Natura 2000",
       "locationDesc": "PT-FA",
-      "qsos": 17328,
-      "activations": 283
+      "qsos": 17480,
+      "activations": 286
     },
     {
       "rank": 3,
@@ -134,8 +134,8 @@
       "reference": "PT-0014",
       "name": "Costa Sudoeste Natura 2000",
       "locationDesc": "PT-BE,PT-FA,PT-SE",
-      "qsos": 10799,
-      "activations": 92
+      "qsos": 10876,
+      "activations": 93
     },
     {
       "rank": 5,
@@ -166,8 +166,8 @@
       "reference": "PT-0048",
       "name": "Cerro da Cabeca Natura 2000",
       "locationDesc": "PT-FA",
-      "qsos": 6900,
-      "activations": 116
+      "qsos": 6953,
+      "activations": 118
     },
     {
       "rank": 9,
