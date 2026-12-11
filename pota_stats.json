@@ -1,15 +1,15 @@
 {
   "metadata": {
     "source": "api.pota.app",
-    "updated_at_utc": "2026-12-10T08:42:24.171479+00:00",
-    "updated_at_human": "2026-12-10 08:42:24 UTC",
+    "updated_at_utc": "2026-12-11T09:57:47.515724+00:00",
+    "updated_at_human": "2026-12-11 09:57:47 UTC",
     "scope": "Portugal (Continente, Açores, Madeira)"
   },
   "summary": {
     "total_parks": 410,
-    "total_activations": 4530,
-    "total_qsos": 251473,
-    "total_attempts": 4958,
+    "total_activations": 4534,
+    "total_qsos": 251564,
+    "total_attempts": 4962,
     "never_activated_count": 81
   },
   "top_activated": [
@@ -18,18 +18,18 @@
       "reference": "PT-0051",
       "name": "Parque Natural da Ria Formosa Nature Park",
       "locationDesc": "PT-FA",
-      "activations": 295,
-      "qsos": 18833,
-      "attempts": 300
+      "activations": 296,
+      "qsos": 18863,
+      "attempts": 301
     },
     {
       "rank": 2,
       "reference": "PT-0054",
       "name": "Ria Formosa Natura 2000",
       "locationDesc": "PT-FA",
-      "activations": 287,
-      "qsos": 17503,
-      "attempts": 291
+      "activations": 288,
+      "qsos": 17533,
+      "attempts": 292
     },
     {
       "rank": 3,
@@ -110,16 +110,16 @@
       "reference": "PT-0051",
       "name": "Parque Natural da Ria Formosa Nature Park",
       "locationDesc": "PT-FA",
-      "qsos": 18833,
-      "activations": 295
+      "qsos": 18863,
+      "activations": 296
     },
     {
       "rank": 2,
       "reference": "PT-0054",
       "name": "Ria Formosa Natura 2000",
       "locationDesc": "PT-FA",
-      "qsos": 17503,
-      "activations": 287
+      "qsos": 17533,
+      "activations": 288
     },
     {
       "rank": 3,
