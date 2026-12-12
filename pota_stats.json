@@ -1,15 +1,15 @@
 {
   "metadata": {
     "source": "api.pota.app",
-    "updated_at_utc": "2026-12-11T09:57:47.515724+00:00",
-    "updated_at_human": "2026-12-11 09:57:47 UTC",
+    "updated_at_utc": "2026-12-12T10:24:10.307762+00:00",
+    "updated_at_human": "2026-12-12 10:24:10 UTC",
     "scope": "Portugal (Continente, Açores, Madeira)"
   },
   "summary": {
     "total_parks": 410,
-    "total_activations": 4534,
-    "total_qsos": 251564,
-    "total_attempts": 4962,
+    "total_activations": 4542,
+    "total_qsos": 251790,
+    "total_attempts": 4970,
     "never_activated_count": 81
   },
   "top_activated": [
