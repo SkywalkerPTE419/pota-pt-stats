@@ -1,15 +1,15 @@
 {
   "metadata": {
     "source": "api.pota.app",
-    "updated_at_utc": "2026-12-15T14:53:57.086628+00:00",
-    "updated_at_human": "2026-12-15 14:53:57 UTC",
+    "updated_at_utc": "2026-12-16T09:05:18.914126+00:00",
+    "updated_at_human": "2026-12-16 09:05:18 UTC",
     "scope": "Portugal (Continente, Açores, Madeira)"
   },
   "summary": {
     "total_parks": 410,
-    "total_activations": 4549,
-    "total_qsos": 252117,
-    "total_attempts": 4977,
+    "total_activations": 4551,
+    "total_qsos": 252177,
+    "total_attempts": 4979,
     "never_activated_count": 81
   },
   "top_activated": [
@@ -54,9 +54,9 @@
       "reference": "PT-0014",
       "name": "Costa Sudoeste Natura 2000",
       "locationDesc": "PT-BE,PT-FA,PT-SE",
-      "activations": 93,
-      "qsos": 10876,
-      "attempts": 98
+      "activations": 94,
+      "qsos": 10923,
+      "attempts": 99
     },
     {
       "rank": 6,
@@ -134,8 +134,8 @@
       "reference": "PT-0014",
       "name": "Costa Sudoeste Natura 2000",
       "locationDesc": "PT-BE,PT-FA,PT-SE",
-      "qsos": 10876,
-      "activations": 93
+      "qsos": 10923,
+      "activations": 94
     },
     {
       "rank": 5,
