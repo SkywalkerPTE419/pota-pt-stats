@@ -1,15 +1,15 @@
 {
   "metadata": {
     "source": "api.pota.app",
-    "updated_at_utc": "2026-12-16T09:05:18.914126+00:00",
-    "updated_at_human": "2026-12-16 09:05:18 UTC",
+    "updated_at_utc": "2026-12-17T01:15:59.259329+00:00",
+    "updated_at_human": "2026-12-17 01:15:59 UTC",
     "scope": "Portugal (Continente, Açores, Madeira)"
   },
   "summary": {
     "total_parks": 410,
-    "total_activations": 4551,
-    "total_qsos": 252177,
-    "total_attempts": 4979,
+    "total_activations": 4555,
+    "total_qsos": 252364,
+    "total_attempts": 4983,
     "never_activated_count": 81
   },
   "top_activated": [
@@ -18,18 +18,18 @@
       "reference": "PT-0051",
       "name": "Parque Natural da Ria Formosa Nature Park",
       "locationDesc": "PT-FA",
-      "activations": 296,
-      "qsos": 18863,
-      "attempts": 301
+      "activations": 297,
+      "qsos": 18931,
+      "attempts": 302
     },
     {
       "rank": 2,
       "reference": "PT-0054",
       "name": "Ria Formosa Natura 2000",
       "locationDesc": "PT-FA",
-      "activations": 288,
-      "qsos": 17533,
-      "attempts": 292
+      "activations": 289,
+      "qsos": 17601,
+      "attempts": 293
     },
     {
       "rank": 3,
@@ -45,9 +45,9 @@
       "reference": "PT-0048",
       "name": "Cerro da Cabeca Natura 2000",
       "locationDesc": "PT-FA",
-      "activations": 119,
-      "qsos": 6996,
-      "attempts": 119
+      "activations": 120,
+      "qsos": 7021,
+      "attempts": 120
     },
     {
       "rank": 5,
@@ -110,16 +110,16 @@
       "reference": "PT-0051",
       "name": "Parque Natural da Ria Formosa Nature Park",
       "locationDesc": "PT-FA",
-      "qsos": 18863,
-      "activations": 296
+      "qsos": 18931,
+      "activations": 297
     },
     {
       "rank": 2,
       "reference": "PT-0054",
       "name": "Ria Formosa Natura 2000",
       "locationDesc": "PT-FA",
-      "qsos": 17533,
-      "activations": 288
+      "qsos": 17601,
+      "activations": 289
     },
     {
       "rank": 3,
@@ -166,8 +166,8 @@
       "reference": "PT-0048",
       "name": "Cerro da Cabeca Natura 2000",
       "locationDesc": "PT-FA",
-      "qsos": 6996,
-      "activations": 119
+      "qsos": 7021,
+      "activations": 120
     },
     {
       "rank": 9,
