@@ -1,15 +1,15 @@
 {
   "metadata": {
     "source": "api.pota.app",
-    "updated_at_utc": "2026-12-17T01:15:59.259329+00:00",
-    "updated_at_human": "2026-12-17 01:15:59 UTC",
+    "updated_at_utc": "2026-12-17T23:19:17.022064+00:00",
+    "updated_at_human": "2026-12-17 23:19:17 UTC",
     "scope": "Portugal (Continente, Açores, Madeira)"
   },
   "summary": {
     "total_parks": 410,
-    "total_activations": 4555,
-    "total_qsos": 252364,
-    "total_attempts": 4983,
+    "total_activations": 4575,
+    "total_qsos": 252896,
+    "total_attempts": 5003,
     "never_activated_count": 81
   },
   "top_activated": [
@@ -18,36 +18,36 @@
       "reference": "PT-0051",
       "name": "Parque Natural da Ria Formosa Nature Park",
       "locationDesc": "PT-FA",
-      "activations": 297,
-      "qsos": 18931,
-      "attempts": 302
+      "activations": 300,
+      "qsos": 18997,
+      "attempts": 305
     },
     {
       "rank": 2,
       "reference": "PT-0054",
       "name": "Ria Formosa Natura 2000",
       "locationDesc": "PT-FA",
-      "activations": 289,
-      "qsos": 17601,
-      "attempts": 293
+      "activations": 292,
+      "qsos": 17667,
+      "attempts": 296
     },
     {
       "rank": 3,
+      "reference": "PT-0048",
+      "name": "Cerro da Cabeca Natura 2000",
+      "locationDesc": "PT-FA",
+      "activations": 123,
+      "qsos": 7113,
+      "attempts": 123
+    },
+    {
+      "rank": 4,
       "reference": "PT-0070",
       "name": "Reserva da Biosfera Transfronteirica Geres-Xures UNESCO Biosphere Reserve",
       "locationDesc": "PT-BR,PT-VC,PT-VR",
       "activations": 123,
       "qsos": 4588,
       "attempts": 126
-    },
-    {
-      "rank": 4,
-      "reference": "PT-0048",
-      "name": "Cerro da Cabeca Natura 2000",
-      "locationDesc": "PT-FA",
-      "activations": 120,
-      "qsos": 7021,
-      "attempts": 120
     },
     {
       "rank": 5,
@@ -110,24 +110,24 @@
       "reference": "PT-0051",
       "name": "Parque Natural da Ria Formosa Nature Park",
       "locationDesc": "PT-FA",
-      "qsos": 18931,
-      "activations": 297
+      "qsos": 18997,
+      "activations": 300
     },
     {
       "rank": 2,
       "reference": "PT-0054",
       "name": "Ria Formosa Natura 2000",
       "locationDesc": "PT-FA",
-      "qsos": 17601,
-      "activations": 289
+      "qsos": 17667,
+      "activations": 292
     },
     {
       "rank": 3,
       "reference": "PT-0164",
       "name": "Parque Natural de Sao Miguel Nature Park",
       "locationDesc": "PT-AC",
-      "qsos": 16576,
-      "activations": 31
+      "qsos": 16598,
+      "activations": 32
     },
     {
       "rank": 4,
@@ -166,8 +166,8 @@
       "reference": "PT-0048",
       "name": "Cerro da Cabeca Natura 2000",
       "locationDesc": "PT-FA",
-      "qsos": 7021,
-      "activations": 120
+      "qsos": 7113,
+      "activations": 123
     },
     {
       "rank": 9,
