@@ -1,15 +1,15 @@
 {
   "metadata": {
     "source": "api.pota.app",
-    "updated_at_utc": "2026-12-19T22:44:36.127178+00:00",
-    "updated_at_human": "2026-12-19 22:44:36 UTC",
+    "updated_at_utc": "2026-12-20T23:02:02.775474+00:00",
+    "updated_at_human": "2026-12-20 23:02:02 UTC",
     "scope": "Portugal (Continente, Açores, Madeira)"
   },
   "summary": {
     "total_parks": 410,
-    "total_activations": 4587,
-    "total_qsos": 253124,
-    "total_attempts": 5015,
+    "total_activations": 4595,
+    "total_qsos": 253331,
+    "total_attempts": 5023,
     "never_activated_count": 81
   },
   "top_activated": [
@@ -18,18 +18,18 @@
       "reference": "PT-0051",
       "name": "Parque Natural da Ria Formosa Nature Park",
       "locationDesc": "PT-FA",
-      "activations": 300,
-      "qsos": 18997,
-      "attempts": 305
+      "activations": 302,
+      "qsos": 19051,
+      "attempts": 307
     },
     {
       "rank": 2,
       "reference": "PT-0054",
       "name": "Ria Formosa Natura 2000",
       "locationDesc": "PT-FA",
-      "activations": 292,
-      "qsos": 17667,
-      "attempts": 296
+      "activations": 294,
+      "qsos": 17721,
+      "attempts": 298
     },
     {
       "rank": 3,
@@ -45,9 +45,9 @@
       "reference": "PT-0070",
       "name": "Reserva da Biosfera Transfronteirica Geres-Xures UNESCO Biosphere Reserve",
       "locationDesc": "PT-BR,PT-VC,PT-VR",
-      "activations": 123,
-      "qsos": 4588,
-      "attempts": 126
+      "activations": 124,
+      "qsos": 4650,
+      "attempts": 127
     },
     {
       "rank": 5,
@@ -110,16 +110,16 @@
       "reference": "PT-0051",
       "name": "Parque Natural da Ria Formosa Nature Park",
       "locationDesc": "PT-FA",
-      "qsos": 18997,
-      "activations": 300
+      "qsos": 19051,
+      "activations": 302
     },
     {
       "rank": 2,
       "reference": "PT-0054",
       "name": "Ria Formosa Natura 2000",
       "locationDesc": "PT-FA",
-      "qsos": 17667,
-      "activations": 292
+      "qsos": 17721,
+      "activations": 294
     },
     {
       "rank": 3,
