@@ -1,15 +1,15 @@
 {
   "metadata": {
     "source": "api.pota.app",
-    "updated_at_utc": "2026-12-26T23:21:58.435274+00:00",
-    "updated_at_human": "2026-12-26 23:21:58 UTC",
+    "updated_at_utc": "2026-12-27T23:27:18.424860+00:00",
+    "updated_at_human": "2026-12-27 23:27:18 UTC",
     "scope": "Portugal (Continente, Açores, Madeira)"
   },
   "summary": {
     "total_parks": 410,
-    "total_activations": 4611,
-    "total_qsos": 253792,
-    "total_attempts": 5040,
+    "total_activations": 4613,
+    "total_qsos": 253899,
+    "total_attempts": 5042,
     "never_activated_count": 81
   },
   "top_activated": [
@@ -33,21 +33,21 @@
     },
     {
       "rank": 3,
+      "reference": "PT-0070",
+      "name": "Reserva da Biosfera Transfronteirica Geres-Xures UNESCO Biosphere Reserve",
+      "locationDesc": "PT-BR,PT-VC,PT-VR",
+      "activations": 125,
+      "qsos": 4687,
+      "attempts": 128
+    },
+    {
+      "rank": 4,
       "reference": "PT-0048",
       "name": "Cerro da Cabeca Natura 2000",
       "locationDesc": "PT-FA",
       "activations": 124,
       "qsos": 7149,
       "attempts": 124
-    },
-    {
-      "rank": 4,
-      "reference": "PT-0070",
-      "name": "Reserva da Biosfera Transfronteirica Geres-Xures UNESCO Biosphere Reserve",
-      "locationDesc": "PT-BR,PT-VC,PT-VR",
-      "activations": 124,
-      "qsos": 4650,
-      "attempts": 127
     },
     {
       "rank": 5,
