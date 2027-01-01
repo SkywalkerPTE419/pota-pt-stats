@@ -1,15 +1,15 @@
 {
   "metadata": {
     "source": "api.pota.app",
-    "updated_at_utc": "2026-12-31T00:51:53.413222+00:00",
-    "updated_at_human": "2026-12-31 00:51:53 UTC",
+    "updated_at_utc": "2027-01-01T01:10:26.611712+00:00",
+    "updated_at_human": "2027-01-01 01:10:26 UTC",
     "scope": "Portugal (Continente, Açores, Madeira)"
   },
   "summary": {
     "total_parks": 410,
-    "total_activations": 4628,
-    "total_qsos": 254232,
-    "total_attempts": 5057,
+    "total_activations": 4643,
+    "total_qsos": 254750,
+    "total_attempts": 5072,
     "never_activated_count": 81
   },
   "top_activated": [
@@ -54,9 +54,9 @@
       "reference": "PT-0041",
       "name": "Parque Natural de Sintra-Cascais Nature Park",
       "locationDesc": "PT-LI",
-      "activations": 95,
-      "qsos": 3866,
-      "attempts": 121
+      "activations": 96,
+      "qsos": 3951,
+      "attempts": 122
     },
     {
       "rank": 6,
@@ -78,20 +78,20 @@
     },
     {
       "rank": 8,
+      "reference": "PT-0094",
+      "name": "Parque Florestal de Monsanto National Park",
+      "locationDesc": "PT-LI",
+      "activations": 80,
+      "qsos": 2297,
+      "attempts": 87
+    },
+    {
+      "rank": 9,
       "reference": "PT-0068",
       "name": "Serras d'Aire e Candeeiros Natura 2000",
       "locationDesc": "PT-LE,PT-SA",
       "activations": 79,
       "qsos": 2843,
-      "attempts": 85
-    },
-    {
-      "rank": 9,
-      "reference": "PT-0094",
-      "name": "Parque Florestal de Monsanto National Park",
-      "locationDesc": "PT-LI",
-      "activations": 78,
-      "qsos": 2275,
       "attempts": 85
     },
     {
